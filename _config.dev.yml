@@ -11,3 +11,6 @@ sass:
 collections:
   styleguide:
     output               : true
+
+# Search engine indexing
+noindex: true

@@ -25,6 +25,9 @@ google_fonts:
 
 google_analytics         : # Set in _config.prod.yml only
 
+# Search engine indexing
+noindex: true
+
 search_full_content: false # can have performance implications for large sites
 
 disqus:

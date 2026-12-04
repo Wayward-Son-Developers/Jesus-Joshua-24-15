@@ -12,4 +12,7 @@ collections:
   styleguide:
     output               : false
 
-google_analytics         : "GTM-MDJGJBMC" # Google Analytics id, e.g. "UA-NNNNNNNN-N"
+google_analytics         : "GTM-MDJGJBMC"
+
+# Search engine indexing
+noindex: false
