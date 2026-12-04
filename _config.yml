@@ -23,7 +23,7 @@ google_fonts:
     weights              : "200..700"
     italic               : false
 
-google_analytics         : # Google Analytics id, e.g. "UA-NNNNNNNN-N"
+google_analytics         : # Set in _config.prod.yml only
 
 search_full_content: false # can have performance implications for large sites
 

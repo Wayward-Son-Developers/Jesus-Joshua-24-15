@@ -11,3 +11,5 @@ sass:
 collections:
   styleguide:
     output               : false
+
+google_analytics         : "GTM-MDJGJBMC" # Google Analytics id, e.g. "UA-NNNNNNNN-N"
