@@ -14,7 +14,7 @@ layout: default
       </div>
 
       <div class="page-content">
-        <header class="page-header">
+        <header class="page-header text-left">
           {% assign title = page.title | markdownify | strip_html %}
           {% if page.link %}
             <h1 id="page-title" class="page-title p-name"><a href="{{ page.link }}">{{ title }} <span class="link-arrow">&rarr;</span></a></h1>
